@@ -1,0 +1,115 @@
+Runtime: 10.0.1
+
+Проверка                                         Строк      Итог
+digits: Array.Sort с Default отсортировал         1000        да
+digits: Array.Sort с CurrentCulture отсортировал    1000        да
+digits: Array.Sort с InvariantCulture отсортировал    1000        да
+digits: Array.Sort с Ordinal отсортировал         1000        да
+digits: Array.Sort с OrdinalIgnoreCase отсортировал    1000        да
+digits: List.Sort с Ordinal даёт то же            1000        да
+digits: Span.Sort с Ordinal даёт то же            1000        да
+digits: OrderBy с Ordinal даёт то же              1000        да
+digits: Comparison даёт то же, что Ordinal        1000        да
+digits: List.Sort без компаратора даёт то же      1000        да
+digits: OrderBy без компаратора даёт то же        1000        да
+words: Array.Sort с Default отсортировал          1000        да
+words: Array.Sort с CurrentCulture отсортировал    1000        да
+words: Array.Sort с InvariantCulture отсортировал    1000        да
+words: Array.Sort с Ordinal отсортировал          1000        да
+words: Array.Sort с OrdinalIgnoreCase отсортировал    1000        да
+words: List.Sort с Ordinal даёт то же             1000        да
+words: Span.Sort с Ordinal даёт то же             1000        да
+words: OrderBy с Ordinal даёт то же               1000        да
+words: Comparison даёт то же, что Ordinal         1000        да
+words: List.Sort без компаратора даёт то же       1000        да
+words: OrderBy без компаратора даёт то же         1000        да
+prefix: Array.Sort с Default отсортировал         1000        да
+prefix: Array.Sort с CurrentCulture отсортировал    1000        да
+prefix: Array.Sort с InvariantCulture отсортировал    1000        да
+prefix: Array.Sort с Ordinal отсортировал         1000        да
+prefix: Array.Sort с OrdinalIgnoreCase отсортировал    1000        да
+prefix: List.Sort с Ordinal даёт то же            1000        да
+prefix: Span.Sort с Ordinal даёт то же            1000        да
+prefix: OrderBy с Ordinal даёт то же              1000        да
+prefix: Comparison даёт то же, что Ordinal        1000        да
+prefix: List.Sort без компаратора даёт то же      1000        да
+prefix: OrderBy без компаратора даёт то же        1000        да
+diacritics: Array.Sort с Default отсортировал     1000        да
+diacritics: Array.Sort с CurrentCulture отсортировал    1000        да
+diacritics: Array.Sort с InvariantCulture отсортировал    1000        да
+diacritics: Array.Sort с Ordinal отсортировал     1000        да
+diacritics: Array.Sort с OrdinalIgnoreCase отсортировал    1000        да
+diacritics: List.Sort с Ordinal даёт то же        1000        да
+diacritics: Span.Sort с Ordinal даёт то же        1000        да
+diacritics: OrderBy с Ordinal даёт то же          1000        да
+diacritics: Comparison даёт то же, что Ordinal    1000        да
+diacritics: List.Sort без компаратора даёт то же    1000        да
+diacritics: OrderBy без компаратора даёт то же    1000        да
+long: Array.Sort с Default отсортировал           1000        да
+long: Array.Sort с CurrentCulture отсортировал    1000        да
+long: Array.Sort с InvariantCulture отсортировал    1000        да
+long: Array.Sort с Ordinal отсортировал           1000        да
+long: Array.Sort с OrdinalIgnoreCase отсортировал    1000        да
+long: List.Sort с Ordinal даёт то же              1000        да
+long: Span.Sort с Ordinal даёт то же              1000        да
+long: OrderBy с Ordinal даёт то же                1000        да
+long: Comparison даёт то же, что Ordinal          1000        да
+long: List.Sort без компаратора даёт то же        1000        да
+long: OrderBy без компаратора даёт то же          1000        да
+digits: Array.Sort с Default отсортировал        10000        да
+digits: Array.Sort с CurrentCulture отсортировал   10000        да
+digits: Array.Sort с InvariantCulture отсортировал   10000        да
+digits: Array.Sort с Ordinal отсортировал        10000        да
+digits: Array.Sort с OrdinalIgnoreCase отсортировал   10000        да
+digits: List.Sort с Ordinal даёт то же           10000        да
+digits: Span.Sort с Ordinal даёт то же           10000        да
+digits: OrderBy с Ordinal даёт то же             10000        да
+digits: Comparison даёт то же, что Ordinal       10000        да
+digits: List.Sort без компаратора даёт то же     10000        да
+digits: OrderBy без компаратора даёт то же       10000        да
+words: Array.Sort с Default отсортировал         10000        да
+words: Array.Sort с CurrentCulture отсортировал   10000        да
+words: Array.Sort с InvariantCulture отсортировал   10000        да
+words: Array.Sort с Ordinal отсортировал         10000        да
+words: Array.Sort с OrdinalIgnoreCase отсортировал   10000        да
+words: List.Sort с Ordinal даёт то же            10000        да
+words: Span.Sort с Ordinal даёт то же            10000        да
+words: OrderBy с Ordinal даёт то же              10000        да
+words: Comparison даёт то же, что Ordinal        10000        да
+words: List.Sort без компаратора даёт то же      10000        да
+words: OrderBy без компаратора даёт то же        10000        да
+prefix: Array.Sort с Default отсортировал        10000        да
+prefix: Array.Sort с CurrentCulture отсортировал   10000        да
+prefix: Array.Sort с InvariantCulture отсортировал   10000        да
+prefix: Array.Sort с Ordinal отсортировал        10000        да
+prefix: Array.Sort с OrdinalIgnoreCase отсортировал   10000        да
+prefix: List.Sort с Ordinal даёт то же           10000        да
+prefix: Span.Sort с Ordinal даёт то же           10000        да
+prefix: OrderBy с Ordinal даёт то же             10000        да
+prefix: Comparison даёт то же, что Ordinal       10000        да
+prefix: List.Sort без компаратора даёт то же     10000        да
+prefix: OrderBy без компаратора даёт то же       10000        да
+diacritics: Array.Sort с Default отсортировал    10000        да
+diacritics: Array.Sort с CurrentCulture отсортировал   10000        да
+diacritics: Array.Sort с InvariantCulture отсортировал   10000        да
+diacritics: Array.Sort с Ordinal отсортировал    10000        да
+diacritics: Array.Sort с OrdinalIgnoreCase отсортировал   10000        да
+diacritics: List.Sort с Ordinal даёт то же       10000        да
+diacritics: Span.Sort с Ordinal даёт то же       10000        да
+diacritics: OrderBy с Ordinal даёт то же         10000        да
+diacritics: Comparison даёт то же, что Ordinal   10000        да
+diacritics: List.Sort без компаратора даёт то же   10000        да
+diacritics: OrderBy без компаратора даёт то же   10000        да
+long: Array.Sort с Default отсортировал          10000        да
+long: Array.Sort с CurrentCulture отсортировал   10000        да
+long: Array.Sort с InvariantCulture отсортировал   10000        да
+long: Array.Sort с Ordinal отсортировал          10000        да
+long: Array.Sort с OrdinalIgnoreCase отсортировал   10000        да
+long: List.Sort с Ordinal даёт то же             10000        да
+long: Span.Sort с Ordinal даёт то же             10000        да
+long: OrderBy с Ordinal даёт то же               10000        да
+long: Comparison даёт то же, что Ordinal         10000        да
+long: List.Sort без компаратора даёт то же       10000        да
+long: OrderBy без компаратора даёт то же         10000        да
+
+Сверка прошла.

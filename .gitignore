@@ -1,0 +1,12 @@
+bin/
+obj/
+.vs/
+BenchmarkDotNet.Artifacts/
+/Bdn/
+*.suo
+
+# Отчёты пишутся в корень проекта, а в репозиторий кладутся руками в Results
+/calls_net*.txt
+/orders_net*.txt
+/checks_net*.txt
+/timing_net*.txt

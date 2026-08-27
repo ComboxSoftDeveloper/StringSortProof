@@ -1,0 +1,23 @@
+Runtime: 9.0.19
+Культура процесса: ru-UA
+
+Исходный набор: Apple apple Banana banana z Z _x 1a abc ABC äpfel affe öl ol år ar café cafe
+
+  Порядок                     Строки
+  Ordinal                     1a ABC Apple Banana Z _x abc affe apple ar banana cafe café ol z äpfel år öl
+  OrdinalIgnoreCase           1a abc ABC affe Apple apple ar banana Banana cafe café ol Z z _x äpfel år öl
+  InvariantCulture            _x 1a abc ABC affe äpfel apple Apple ar år banana Banana cafe café ol öl z Z
+
+  без компаратора, en-US      _x 1a abc ABC affe äpfel apple Apple ar år banana Banana cafe café ol öl z Z
+    порядок как у Ordinal     нет
+  без компаратора, sv-SE      _x 1a abc ABC affe apple Apple ar banana Banana cafe café ol z Z år äpfel öl
+    порядок как у Ordinal     нет
+  без компаратора, de-DE      _x 1a abc ABC affe äpfel apple Apple ar år banana Banana cafe café ol öl z Z
+    порядок как у Ordinal     нет
+  без компаратора, tr-TR      _x 1a abc ABC affe äpfel apple Apple ar år banana Banana cafe café ol öl z Z
+    порядок как у Ordinal     нет
+  без компаратора, ru-RU      _x 1a abc ABC affe äpfel apple Apple ar år banana Banana cafe café ol öl z Z
+    порядок как у Ordinal     нет
+
+Сортировка без компаратора идёт через Comparer<string>.Default, а он
+сравнивает с учётом культуры процесса.

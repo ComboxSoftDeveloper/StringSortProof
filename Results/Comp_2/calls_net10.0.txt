@@ -1,0 +1,44 @@
+Runtime: 10.0.5
+Культура: ru-RU
+Режим сравнения строк без ICU: False
+
+Набор digits, 10000 строк
+  Компаратор            Сравнений  Отсортирован   Порядок как у Ordinal
+  Default                  144238            да                      да
+  CurrentCulture           144238            да                      да
+  InvariantCulture         144238            да                      да
+  Ordinal                  144238            да                      да
+  OrdinalIgnoreCase        144238            да                      да
+
+Набор words, 10000 строк
+  Компаратор            Сравнений  Отсортирован   Порядок как у Ordinal
+  Default                  142759            да                      да
+  CurrentCulture           142759            да                      да
+  InvariantCulture         142759            да                      да
+  Ordinal                  142759            да                      да
+  OrdinalIgnoreCase        142759            да                      да
+
+Набор prefix, 10000 строк
+  Компаратор            Сравнений  Отсортирован   Порядок как у Ordinal
+  Default                  144220            да                      да
+  CurrentCulture           144220            да                      да
+  InvariantCulture         144220            да                      да
+  Ordinal                  144220            да                      да
+  OrdinalIgnoreCase        144220            да                      да
+
+Набор diacritics, 10000 строк
+  Компаратор            Сравнений  Отсортирован   Порядок как у Ordinal
+  Default                  148652            да                     нет
+  CurrentCulture           148652            да                     нет
+  InvariantCulture         148652            да                     нет
+  Ordinal                  152004            да                      да
+  OrdinalIgnoreCase        152004            да                      да
+
+Набор long, 10000 строк
+  Компаратор            Сравнений  Отсортирован   Порядок как у Ordinal
+  Default                  142216            да                      да
+  CurrentCulture           142216            да                      да
+  InvariantCulture         142216            да                      да
+  Ordinal                  142216            да                      да
+  OrdinalIgnoreCase        142216            да                      да
+
